@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preeti & Kush Royal Wedding Invitation</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animate.css For Intense Entry/Intro Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Premium Indian Wedding Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        .font-serif-royal { font-family: 'Cinzel', serif; }
+        .font-playfair { font-family: 'Playfair Display', serif; }
+        .font-sans-main { font-family: 'Montserrat', sans-serif; }
+        
+        /* Premium Peacock Metallic Gold Gradient */
+        .gold-gradient-text {
+            background: linear-gradient(90deg, #dfba73 0%, #f5e3b5 50%, #c29947 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-peacock-dark { background-color: #05221e; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-[#fcfbf7] text-[#223330] font-sans-main overflow-x-hidden">
+
+    <!-- 🌟 LAYER 1: CINEMATIC ENTRY PORTAL SCREEN -->
+    <div id="entryPortal" class="fixed inset-0 z-50 bg-peacock-dark flex flex-col justify-center items-center overflow-hidden px-4">
+        <!-- Floating Peacock Colors Blur Background Elements -->
+        <div class="absolute w-[400px] h-[400px] rounded-full bg-[#0d4d43] blur-[120px] opacity-60 top-[-10%] left-[-10%]"></div>
+        <div class="absolute w-[400px] h-[400px] rounded-full bg-[#09353a] blur-[120px] opacity-50 bottom-[-10%] right-[-10%]"></div>
+
+        <div class="text-center relative z-10 max-w-lg mx-auto flex flex-col items-center">
+            <!-- Peacock Inspired Emblem Icon -->
+            <div class="mb-4 animate__animated animate__fadeInDown text-[#dfba73]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+            </div>
+
+            <!-- COUPLE PHOTO (Bloom & Zoom Entry Animation) -->
+            <!-- PHOTO YAHAN BADLEIN: src ke andar apni main couple pre-wedding portrait picture ka link dalein -->
+            <div class="w-56 h-56 md:w-64 md:h-64 rounded-full border-4 border-[#dfba73] p-2 bg-gradient-to-b from-[#0d4d43] to-[#c5a059] shadow-2xl mb-8 animate__animated animate__zoomIn animate__delay-1s overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=600" alt="Preeti & Kush Portrait" class="w-full h-full object-cover rounded-full">
+            </div>
+
+            <h2 class="text-xs uppercase tracking-[0.5em] text-[#dfba73] mb-3 font-medium animate__animated animate__fadeInUp animate__delay-1s">The Royal Invitation</h2>
+            <h1 class="font-serif-royal text-3xl md:text-5xl gold-gradient-text my-2 tracking-wide font-bold animate__animated animate__fadeInUp animate__delay-2s">Preeti & Kush</h1>
+            
+            <!-- Enter Button with Pulsing Effect -->
+            <button onclick="closePortal()" class="mt-10 px-8 py-3 rounded-full border border-[#dfba73] text-[#dfba73] tracking-[0.2em] uppercase text-xs font-semibold bg-transparent hover:bg-[#dfba73] hover:text-black transition-all duration-500 shadow-lg transform hover:scale-105 animate__animated animate__pulse animate__infinite">
+                Enter Celebration
+            </button>
+        </div>
+    </div>
+
+
+    <!-- 🌟 LAYER 2: MAIN WEBSITE WEB CONTENT (Initially Hidden) -->
+    <div id="mainWebsiteContent" class="opacity-0 transition-opacity duration-1000">
+        
+        <!-- ROYAL BANNER HERO SECTION -->
+        <section class="h-[80vh] bg-[#0d4d43] text-white flex flex-col justify-center items-center text-center px-4 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920');"></div>
+            <div class="relative z-10">
+                <p class="font-serif-royal text-sm tracking-[0.4em] text-[#dfba73] mb-4 uppercase">Together With Their Families</p>
+                <h2 class="font-playfair text-4xl md:text-6xl text-white italic">Are Cordially Invited To Celebrate</h2>
+                <div class="w-32 h-[1px] bg-[#dfba73] my-8 mx-auto"></div>
+                <p class="font-serif-royal text-2xl tracking-[0.3em] text-[#dfba73]">OCTOBER 11 - 13, 2026</p>
+            </div>
+        </section>
+
+        <!-- TIMELINE CELEBRATION SECTION -->
+        <section class="py-24 px-4 max-w-4xl mx-auto">
+            <h2 data-aos="fade-up" class="font-serif-royal text-3xl md:text-4xl text-center text-[#0d4d43] mb-24 tracking-wider font-bold">The Wedding Itinerary</h2>
+            
+            <div class="relative border-l-2 border-[#c5a059] ml-4 md:mx-auto md:max-w-xl">
+                
+                <!-- EVENT 1: MAMERU -->
+                <div class="mb-20 ml-8 relative" data-aos="fade-up" data-aos-duration="1200">
+                    <span class="absolute -left-[41px] top-1 bg-[#0d4d43] w-5 h-5 rounded-full border-4 border-white shadow-lg animate-pulse"></span>
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-[#e6e8e7] transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <span class="text-xs uppercase tracking-widest text-[#c5a059] font-bold">Day 1</span>
+                        <h3 class="font-serif-royal text-2xl text-[#0d4d43] mt-2 font-bold">Mameru Ceremony</h3>
+                        <p class="text-sm font-semibold text-gray-500 mt-1">📅 October 11, 2026 | ⏰ 10:00 AM Onwards</p>
+                        <p class="text-gray-600 mt-4 text-sm leading-relaxed">A beautiful welcoming of traditional joy, values, and custom maternal family blessings.</p>
+                        <a href="#" class="inline-block mt-6 text-xs tracking-wider uppercase bg-[#0d4d43] text-white px-6 py-3 rounded-full hover:bg-black transition duration-300 shadow-md">View Venue Directions</a>
+                    </div>
+                </div>
+
+                <!-- EVENT 2: HALDI -->
+                <div class="mb-20 ml-8 relative" data-aos="fade-up" data-aos-duration="1200">
+                    <span class="absolute -left-[41px] top-1 bg-[#e0a922] w-5 h-5 rounded-full border-4 border-white shadow-lg"></span>
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-[#e6e8e7] transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <span class="text-xs uppercase tracking-widest text-[#e0a922] font-bold">Day 2</span>
+                        <h3 class="font-serif-royal text-2xl text-[#0d4d43] mt-2 font-bold">Haldi Ceremony</h3>
+                        <p class="text-sm font-semibold text-gray-500 mt-1">📅 October 12, 2026 | ⏰ 09:00 AM Onwards</p>
+                        <p class="text-gray-600 mt-4 text-sm leading-relaxed">Yellow theme explosion! Join us for auspicious turmeric smears and non-stop music dhol beats.</p>
+                        <a href="#" class="inline-block mt-6 text-xs tracking-wider uppercase border border-[#e0a922] text-[#e0a922] px-6 py-3 rounded-full hover:bg-[#e0a922] hover:text-white transition duration-300 shadow-sm">View Venue Directions</a>
+                    </div>
+                </div>
+
+                <!-- EVENT 3: JAAN AAGMAN -->
+                <div class="mb-6 ml-8 relative" data-aos="fade-up" data-aos-duration="1200">
+                    <span class="absolute -left-[41px] top-1 bg-[#05221e] w-5 h-5 rounded-full border-4 border-white shadow-lg"></span>
+                    <div class="bg-white p-8 rounded-3xl shadow-xl border border-[#e6e8e7] transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                        <span class="text-xs uppercase tracking-widest text-[#0d4d43] font-bold">The Grand Muhurat</span>
+                        <h3 class="font-serif-royal text-2xl text-[#0d4d43] mt-2 font-bold">Jaan Aagman & Wedding</h3>
+                        <p class="text-sm font-semibold text-gray-500 mt-1">📅 October 13, 2026 | ⏰ 04:00 PM Onwards</p>
+                        <p class="text-gray-600 mt-4 text-sm leading-relaxed">Witness the royal procession arrival with dhol tasha, wedding garlands, and a lavish reception dinner.</p>
+                        <a href="#" class="inline-block mt-6 text-xs tracking-wider uppercase bg-[#0d4d43] text-white px-6 py-3 rounded-full hover:bg-black transition duration-300 shadow-md">Google Maps Location</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-peacock-dark text-white py-16 text-center text-sm tracking-widest uppercase">
+            <p class="gold-gradient-text font-serif-royal text-lg mb-2">#PreetiKiKush-i</p>
+            <p class="text-xs text-gray-400 opacity-60 font-light mt-4">Wedding Digital Invitation Website</p>
+        </footer>
+    </div>
+
+    <!-- JAVASCRIPT FOR ENTRY TRANSITION -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        function closePortal() {
+            var portal = document.getElementById('entryPortal');
+            var mainContent = document.getElementById('mainWebsiteContent');
+            
+            // Portal ko smooth fade out up animation dena
+            portal.classList.add('animate__animated', 'animate__fadeOutUp');
+            
+            setTimeout(function() {
+                portal.style.display = 'none';
+                // Main content reveal
+                mainContent.classList.remove('opacity-0');
+                mainContent.classList.add('opacity-100');
+                // Scroll animation trigger start
+                AOS.init({ once: true });
+            }, 800);
+        }
+    </script>
+</body>
+</html>
